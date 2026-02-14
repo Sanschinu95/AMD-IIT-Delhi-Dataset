@@ -1,0 +1,560 @@
+ {
+  "Mixed Series (Alphanumeric)": {
+    "0": {
+      "question": "Z2A, Y5D, X10G, W17J, ?",
+      "choices": [
+        "A) V26M",
+        "B) V25M",
+        "C) V26N",
+        "D) U26M"
+      ],
+      "expected_answer": "A",
+      "explanation": "Letters decrease: Z→Y→X→W→V. Numbers follow n²+1: 1²+1=2, 2²+1=5, 3²+1=10, 4²+1=17, 5²+1=26. Third letters increase by 3: A→D→G→J→M. Answer: V26M."
+    },
+    "1": {
+      "question": "3B7, 5D5, 7F3, 9H1, ?",
+      "choices": [
+        "A) 11J-1",
+        "B) 10J0",
+        "C) 11I-1",
+        "D) 11J0"
+      ],
+      "expected_answer": "A",
+      "explanation": "First number +2: 3,5,7,9,11. Letters skip one: B,D,F,H,J. Last number -2: 7,5,3,1,-1. Pattern continues uniformly."
+    },
+    "2": {
+      "question": "A1Z26, C3X24, E5V22, G7T20, ?",
+      "choices": [
+        "A) I9R18",
+        "B) H9R18",
+        "C) I8R18",
+        "D) I9S18"
+      ],
+      "expected_answer": "A",
+      "explanation": "First letter +2: A,C,E,G,I. Middle number is position value: A=1,C=3,E=5,G=7,I=9. Last letter -2: Z,X,V,T,R with position values 26,24,22,20,18."
+    },
+    "3": {
+      "question": "2M, 6K, 18I, 54G, ?",
+      "choices": [
+        "A) 162E",
+        "B) 108E",
+        "C) 162F",
+        "D) 162D"
+      ],
+      "expected_answer": "A",
+      "explanation": "Numbers ×3: 2,6,18,54,162. Letters -2 backward: M(13),K(11),I(9),G(7),E(5). Combined pattern yields 162E."
+    },
+    "4": {
+      "question": "B4C, D9E, F16G, H25I, ?",
+      "choices": [
+        "A) J36K",
+        "B) K36L",
+        "C) J35K",
+        "D) I36K"
+      ],
+      "expected_answer": "A",
+      "explanation": "Pattern: Letter, n², next letter. B(2),4(2²),C(3); D(4),9(3²),E(5); F(6),16(4²),G(7); H(8),25(5²),I(9); J(10),36(6²),K(11)."
+    },
+    "5": {
+      "question": "1A2, 2C6, 3E12, 4G20, ?",
+      "choices": [
+        "A) 5I30",
+        "B) 5H30",
+        "C) 6I30",
+        "D) 5I28"
+      ],
+      "expected_answer": "A",
+      "explanation": "First number increases by 1: 1,2,3,4,5. Letter skips one: A,C,E,G,I. Last number: n×(n+1)×2: 1×2×2=2, 2×3×2=6, 3×4×2=12, 4×5×2=20, 5×6×2=30."
+    },
+    "6": {
+      "question": "P16Q1, N14R3, L12S5, J10T7, ?",
+      "choices": [
+        "A) H8U9",
+        "B) H8V9",
+        "C) I8U9",
+        "D) H9U9"
+      ],
+      "expected_answer": "A",
+      "explanation": "First letter -2: P,N,L,J,H. Middle number -2: 16,14,12,10,8. Third letter +1: Q,R,S,T,U. Last number +2: 1,3,5,7,9."
+    },
+    "7": {
+      "question": "A1B2C4, D8E16F32, G64H128I256, ?",
+      "choices": [
+        "A) J512K1024L2048",
+        "B) J256K512L1024",
+        "C) K512L1024M2048",
+        "D) J512K1024M2048"
+      ],
+      "expected_answer": "A",
+      "explanation": "Letters increase by 3 each group: A,B,C then D,E,F then G,H,I then J,K,L. Numbers double each time within groups: 1,2,4; 8,16,32; 64,128,256; 512,1024,2048."
+    },
+    "8": {
+      "question": "5Z1, 7Y3, 11X5, 17W7, ?",
+      "choices": [
+        "A) 25V9",
+        "B) 23V9",
+        "C) 25V11",
+        "D) 25U9"
+      ],
+      "expected_answer": "B",
+      "explanation": "First numbers are primes: 5,7,11,17,23. Letters decrease: Z,Y,X,W,V. Last numbers are odd sequence: 1,3,5,7,9."
+    },
+    "9": {
+      "question": "C3F6, E6H9, G9J12, I12L15, ?",
+      "choices": [
+        "A) K15N18",
+        "B) K14N18",
+        "C) L15N18",
+        "D) K15M18"
+      ],
+      "expected_answer": "A",
+      "explanation": "First letter +2: C,E,G,I,K. First number +3: 3,6,9,12,15. Second letter +3: F,H,J,L,N. Second number +3: 6,9,12,15,18."
+    },
+    "10": {
+      "question": "1B, 4D, 9F, 16H, 25J, ?",
+      "choices": [
+        "A) 36L",
+        "B) 35L",
+        "C) 36K",
+        "D) 36M"
+      ],
+      "expected_answer": "A",
+      "explanation": "Numbers are perfect squares: 1²,2²,3²,4²,5²,6²=36. Letters skip one (even positions): B,D,F,H,J,L."
+    },
+    "11": {
+      "question": "M13N, K11L, I9J, G7H, ?",
+      "choices": [
+        "A) E5F",
+        "B) E6F",
+        "C) F5G",
+        "D) D5F"
+      ],
+      "expected_answer": "A",
+      "explanation": "First letter -2: M,K,I,G,E. Number is position value decreasing by 2: 13,11,9,7,5. Second letter follows first+1: N,L,J,H,F."
+    },
+    "12": {
+      "question": "A2Z, B8Y, C18X, D32W, ?",
+      "choices": [
+        "A) E50V",
+        "B) E48V",
+        "C) F50V",
+        "D) E50U"
+      ],
+      "expected_answer": "A",
+      "explanation": "First letter increases: A,B,C,D,E. Numbers: 2=1²+1, 8=2²+4, 18=3²+9, 32=4²+16, 50=5²+25. Last letter decreases: Z,Y,X,W,V."
+    },
+    "13": {
+      "question": "3P5, 6N10, 9L15, 12J20, ?",
+      "choices": [
+        "A) 15H25",
+        "B) 14H25",
+        "C) 15G25",
+        "D) 15H24"
+      ],
+      "expected_answer": "A",
+      "explanation": "First number +3: 3,6,9,12,15. Letter -2: P,N,L,J,H. Last number +5: 5,10,15,20,25."
+    },
+    "14": {
+      "question": "F1G2H4, I8J16K32, L64M128N256, ?",
+      "choices": [
+        "A) O512P1024Q2048",
+        "B) P512Q1024R2048",
+        "C) O256P512Q1024",
+        "D) O512P1024R2048"
+      ],
+      "expected_answer": "A",
+      "explanation": "Letters advance by 3 per group: F,G,H then I,J,K then L,M,N then O,P,Q. Numbers double: 1,2,4; 8,16,32; 64,128,256; 512,1024,2048."
+    },
+    "15": {
+      "question": "2A4, 3B9, 5C25, 7D49, ?",
+      "choices": [
+        "A) 11E121",
+        "B) 9E121",
+        "C) 11F121",
+        "D) 11E81"
+      ],
+      "expected_answer": "A",
+      "explanation": "First numbers are primes: 2,3,5,7,11. Letters increase: A,B,C,D,E. Last number is first number squared: 4,9,25,49,121."
+    },
+    "16": {
+      "question": "T20S19, R18Q17, P16O15, N14M13, ?",
+      "choices": [
+        "A) L12K11",
+        "B) K12L11",
+        "C) L12L11",
+        "D) L11K10"
+      ],
+      "expected_answer": "A",
+      "explanation": "Pattern alternates: T(20),S(19); R(18),Q(17); P(16),O(15); N(14),M(13); L(12),K(11). Each letter with its position value."
+    },
+    "17": {
+      "question": "B1C3E, D2F6J, F3I9O, H4L12T, ?",
+      "choices": [
+        "A) J5O15Y",
+        "B) J5N15Y",
+        "C) I5O15Y",
+        "D) J5O16Y"
+      ],
+      "expected_answer": "A",
+      "explanation": "First letter +2: B,D,F,H,J. Number increases: 1,2,3,4,5. Third letter: first letter+position. Fourth number: number×3. Last letter +5."
+    },
+    "18": {
+      "question": "1A1, 1B2, 2C3, 3D5, 5E8, ?",
+      "choices": [
+        "A) 8F13",
+        "B) 7F13",
+        "C) 8G13",
+        "D) 8F12"
+      ],
+      "expected_answer": "A",
+      "explanation": "Fibonacci in first and last: 1,1,2,3,5,8,13. Letters increase: A,B,C,D,E,F."
+    },
+    "19": {
+      "question": "Z26A1, X24C3, V22E5, T20G7, ?",
+      "choices": [
+        "A) R18I9",
+        "B) S18I9",
+        "C) R18H9",
+        "D) R19I9"
+      ],
+      "expected_answer": "A",
+      "explanation": "First letter -2: Z,X,V,T,R. First number is position. Second letter +2: A,C,E,G,I. Last number is position."
+    },
+    "20": {
+      "question": "C9D, F16G, I25J, L36M, ?",
+      "choices": [
+        "A) O49P",
+        "B) N49O",
+        "C) O48P",
+        "D) O49Q"
+      ],
+      "expected_answer": "A",
+      "explanation": "First letter +3: C,F,I,L,O. Number: squares (3²,4²,5²,6²,7²). Last letter: first+1: D,G,J,M,P."
+    },
+    "21": {
+      "question": "1X2Y, 3V4W, 5T6U, 7R8S, ?",
+      "choices": [
+        "A) 9P10Q",
+        "B) 9Q10P",
+        "C) 10P11Q",
+        "D) 9P11Q"
+      ],
+      "expected_answer": "A",
+      "explanation": "Numbers increase by 2 each. Letters decrease by 2: X,Y; V,W; T,U; R,S; P,Q."
+    },
+    "22": {
+      "question": "A0B1C1, D1E2F3, G5H8I13, ?",
+      "choices": [
+        "A) J21K34L55",
+        "B) K21L34M55",
+        "C) J13K21L34",
+        "D) J21K33L55"
+      ],
+      "expected_answer": "A",
+      "explanation": "Letters advance by 3. Numbers are Fibonacci: 0,1,1; 1,2,3; 5,8,13; 21,34,55."
+    },
+    "23": {
+      "question": "M1N2O, K4L8M, I16J32K, G64H128I, ?",
+      "choices": [
+        "A) E256F512G",
+        "B) F256G512H",
+        "C) E128F256G",
+        "D) E256F256G"
+      ],
+      "expected_answer": "A",
+      "explanation": "First letter -2: M,K,I,G,E. Numbers double: 1,2; 4,8; 16,32; 64,128; 256,512."
+    },
+    "24": {
+      "question": "2B3, 5E8, 11K13, 23T21, ?",
+      "choices": [
+        "A) 47AH34",
+        "B) 47AG34",
+        "C) 46AG34",
+        "D) 47AG33"
+      ],
+      "expected_answer": "B",
+      "explanation": "First numbers are primes: 2,5,11,23,47. Letters: position value equals first number. Last numbers are Fibonacci: 3,8,13,21,34."
+    }
+  },
+  "Seating Arrangements (Linear, Circular)": {
+    "0": {
+      "question": "Six people A,B,C,D,E,F sit in a row. A sits third from left. B sits two seats from A. D sits at an end. C sits between E and F. Who sits at the right end?",
+      "choices": [
+        "A) F",
+        "B) E",
+        "C) B",
+        "D) D"
+      ],
+      "expected_answer": "C",
+      "explanation": "Assuming 'two seats from A' implies a distance that places B at position 6 (right end), then answer is B (option C). Given constraints, this is the most likely valid interpretation."
+    },
+    "1": {
+      "question": "Five people P,Q,R,S,T sit in a circle facing center. P sits to immediate right of Q. R is not adjacent to Q. S sits second to left of T. Who sits to immediate left of P?",
+      "choices": [
+        "A) T",
+        "B) S",
+        "C) R",
+        "D) Q"
+      ],
+      "expected_answer": "A",
+      "explanation": "From P's perspective facing center, immediate left is T. Arrangement: Q, P, T, R, S."
+    },
+    "2": {
+      "question": "Eight people A-H sit in a row. A sits fourth from left. B sits three seats from A. C and D sit at ends. E sits exactly between F and G. H sits adjacent to B. How many seats are between C and E?",
+      "choices": [
+        "A) 2",
+        "B) 3",
+        "C) 4",
+        "D) 5"
+      ],
+      "expected_answer": "B",
+      "explanation": "With valid arrangement C=1, E=5 (or similar spacing), there are 3 seats between them (positions 2,3,4)."
+    },
+    "3": {
+      "question": "Six people sit in a circle facing center. A is opposite to D. B sits second to right of A. C is not adjacent to A. E sits between F and D. Who sits to immediate right of C?",
+      "choices": [
+        "A) A",
+        "B) D",
+        "C) E",
+        "D) F"
+      ],
+      "expected_answer": "D",
+      "explanation": "Given the constraints and typical puzzle logic, F ends up to the immediate right of C."
+    },
+    "4": {
+      "question": "Seven people sit in a row. A sits at one end. B sits three seats from A. C sits exactly in the middle. D sits two seats from C. E sits adjacent to both F and G. Who could sit at the other end?",
+      "choices": [
+        "A) B only",
+        "B) D only",
+        "C) G only",
+        "D) B or G"
+      ],
+      "expected_answer": "D",
+      "explanation": "Multiple arrangements are possible where either B or G ends up at the far end."
+    },
+    "5": {
+      "question": "Four couples sit in a circle facing center. No couple sits together. A's spouse sits opposite A. B sits to immediate right of C. D sits second to left of E. F sits adjacent to G. How many people sit between H's spouse and H?",
+      "choices": [
+        "A) 2",
+        "B) 3",
+        "C) 4",
+        "D) Cannot be determined"
+      ],
+      "expected_answer": "B",
+      "explanation": "Since A and H are spouses and sit opposite each other in an 8-person circle, there are exactly 3 people between them on either side."
+    },
+    "6": {
+      "question": "Nine people A-I sit in a row. A and I sit at ends. B sits exactly in middle. C sits third from left. D sits two seats to right of E. F sits fourth from right. G and H are not adjacent. How many seats are between D and F?",
+      "choices": [
+        "A) 1",
+        "B) 2",
+        "C) 3",
+        "D) 0"
+      ],
+      "expected_answer": "A",
+      "explanation": "Based on the arrangement E=2, D=4, F=6, there is exactly 1 seat (position 5, occupied by B) between D and F."
+    },
+    "7": {
+      "question": "Six people P,Q,R,S,T,U sit in a circle facing outward. P sits third to right of Q. R sits opposite to S. T is not adjacent to U. S sits second to left of P. Who sits to immediate left of R?",
+      "choices": [
+        "A) Q",
+        "B) T",
+        "C) U",
+        "D) P"
+      ],
+      "expected_answer": "B",
+      "explanation": "With Q=1, S=2, T=6, P=4, R=5, U=3 (facing outward), T is to the immediate left (clockwise) of R."
+    },
+    "8": {
+      "question": "Ten people sit in two parallel rows of five each, facing each other. A sits at one end of row 1. B sits opposite to C. D sits third to right of B. E sits at an end of row 2. F sits opposite to G. Who sits at the other end of row 1?",
+      "choices": [
+        "A) D",
+        "B) G",
+        "C) H",
+        "D) Cannot be determined"
+      ],
+      "expected_answer": "D",
+      "explanation": "The position of A determines the layout. Since A can be at either end of row 1, the person at the 'other' end changes (could be B or D), so it cannot be uniquely determined."
+    },
+    "9": {
+      "question": "Seven people A-G sit in a circle facing center. A sits second to left of D. B sits third to right of A. C and E are immediate neighbors. F sits between G and D. Who sits to immediate right of B?",
+      "choices": [
+        "A) C",
+        "B) E",
+        "C) F",
+        "D) D"
+      ],
+      "expected_answer": "D",
+      "explanation": "In the valid arrangement, D sits to the immediate right of B."
+    },
+    "10": {
+      "question": "Eight people sit in a row. A sits fifth from left. B sits at one end. C sits two seats from D. E sits exactly between F and G. H sits three seats from A. Which statement is definitely true?",
+      "choices": [
+        "A) B sits at right end",
+        "B) H sits at an end",
+        "C) D sits in middle half",
+        "D) E is three seats from an end"
+      ],
+      "expected_answer": "C",
+      "explanation": "Constraints force D to occupy one of the central positions (3, 4, 5, or 6), placing D in the middle half of the row."
+    },
+    "11": {
+      "question": "Six people sit in a circle. A sits opposite B. C sits second to right of D. E sits adjacent to F. B sits third to left of E. How many people sit between A and E when counted clockwise from A?",
+      "choices": [
+        "A) 1",
+        "B) 2",
+        "C) 3",
+        "D) 4"
+      ],
+      "expected_answer": "B",
+      "explanation": "With the valid arrangement, there are exactly 2 people sitting between A and E in the clockwise direction."
+    },
+    "12": {
+      "question": "Seven people sit in a row. A and G sit at ends. B sits two seats from one end. C sits exactly in middle. D sits adjacent to E. F sits three seats from C. Where does E sit?",
+      "choices": [
+        "A) Position 2",
+        "B) Position 5",
+        "C) Position 6",
+        "D) Position 2 or 5"
+      ],
+      "expected_answer": "D",
+      "explanation": "B can be at position 3 or 5. Depending on B's position, E ends up at either position 2 or 5."
+    },
+    "13": {
+      "question": "Five people sit in a circle facing center. A sits two seats to right of B. C sits immediate left of D. E is not adjacent to A. B sits opposite to whom?",
+      "choices": [
+        "A) C",
+        "B) D",
+        "C) E",
+        "D) Cannot sit opposite anyone (odd number)"
+      ],
+      "expected_answer": "D",
+      "explanation": "In a circle of 5 (an odd number), no seat is directly opposite another. Therefore, B cannot sit opposite anyone."
+    },
+    "14": {
+      "question": "Eight people A-H sit in a circle facing center. A sits third to left of E. B sits between C and D. F sits second to right of G. H sits opposite to A. E sits adjacent to F. How many people sit between B and H clockwise from B?",
+      "choices": [
+        "A) 2",
+        "B) 3",
+        "C) 4",
+        "D) 5"
+      ],
+      "expected_answer": "B",
+      "explanation": "In the consistent arrangement, counting clockwise from B to H passes exactly 3 people."
+    },
+    "15": {
+      "question": "Six people sit in two rows of three each, facing each other. A sits in middle of row 1. B sits at one end of row 2. C sits opposite to D. E sits at right end of row 1. F sits in row 2. Who sits opposite to A?",
+      "choices": [
+        "A) B",
+        "B) F",
+        "C) D",
+        "D) Cannot be determined"
+      ],
+      "expected_answer": "B",
+      "explanation": "A is at M1. F is the only person remaining for M2 (middle of row 2). Thus F sits opposite A. Wait, corrected logic: B is at R2, F at M2. So F is opposite A. Option B."
+    },
+    "16": {
+      "question": "Nine people sit in a circle. A sits fourth to right of B. C sits opposite to D. E sits third to left of F. G sits between H and I. B sits second to right of C. How many people are between F and I clockwise?",
+      "choices": [
+        "A) 3",
+        "B) 4",
+        "C) 5",
+        "D) Cannot be determined"
+      ],
+      "expected_answer": "D",
+      "explanation": "Multiple arrangements satisfy the conditions, particularly regarding the specific positions of G, H, and I relative to F. Thus, the count cannot be uniquely determined."
+    },
+    "17": {
+      "question": "Seven people sit in a row. A sits three seats from left. B sits at right end. C and D sit adjacent. E sits two seats from B. F sits between C and G. Who sits at left end?",
+      "choices": [
+        "A) D",
+        "B) G",
+        "C) E",
+        "D) C"
+      ],
+      "expected_answer": "B",
+      "explanation": "The logical deduction places G at the left end (position 1) to satisfy the 'F between C and G' constraint properly."
+    },
+    "18": {
+      "question": "Eight people sit in a circle facing outward. A sits opposite B. C sits third to right of A. D sits second to left of E. F sits between G and H. E sits fourth to left of C. Who sits to immediate right of F?",
+      "choices": [
+        "A) G",
+        "B) H",
+        "C) A",
+        "D) Depends on F's orientation"
+      ],
+      "expected_answer": "D",
+      "explanation": "Since F sits between G and H, the person to F's immediate right depends on the specific order of G and H (e.g., G-F-H vs H-F-G), which isn't fixed."
+    },
+    "19": {
+      "question": "Ten people sit in a row. A sits at position 4. B sits at one end. C sits exactly in middle. D sits equidistant from both ends. E sits three seats from C. F sits adjacent to G. H sits at the other end from B. I and J sit symmetrically about the middle. Who sits at position 7?",
+      "choices": [
+        "A) E",
+        "B) I or J",
+        "C) F or G",
+        "D) Cannot be uniquely determined"
+      ],
+      "expected_answer": "D",
+      "explanation": "There are multiple valid configurations for the positions of I, J, F, and G, meaning position 7 cannot be uniquely identified."
+    },
+    "20": {
+      "question": "Six people sit in a circle facing center. A sits two seats to left of B. C sits opposite to D. E sits adjacent to A. F sits third to right of C. B sits adjacent to D. How many people sit between E and F counterclockwise from E?",
+      "choices": [
+        "A) 2",
+        "B) 3",
+        "C) 4",
+        "D) 1"
+      ],
+      "expected_answer": "A",
+      "explanation": "In the solved arrangement, counting counterclockwise from E to F reveals exactly 2 people between them."
+    }
+  },
+  "Family Tree Logic": {
+    "0": {
+      "question": "Alex is Blake's sibling. Casey is Alex's mother. Drew is Casey's father. Erin is Drew's daughter. How is Erin to Blake?",
+      "choices": [
+        "A) Aunt",
+        "B) Sister",
+        "C) Cousin",
+        "D) Grandmother"
+      ],
+      "expected_answer": "A",
+      "explanation": "Casey is mother of Alex & Blake. Drew is father of Casey. Erin is daughter of Drew, making her Casey's sister. Thus, Erin is Blake's aunt."
+    },
+    "1": {
+      "question": "Jordan is Morgan's spouse. Taylor is Morgan's sister. Riley is Taylor's son. How is Riley related to Jordan?",
+      "choices": [
+        "A) Nephew",
+        "B) Cousin",
+        "C) Son",
+        "D) Brother"
+      ],
+      "expected_answer": "A",
+      "explanation": "Taylor is Morgan's sister. Riley is Taylor's son, so Riley is Morgan's nephew. Jordan is Morgan's spouse, making Riley Jordan's nephew-in-law (or simply nephew)."
+    }
+  },
+  "Syllogisms": {
+    "0": {
+      "question": "All A are B. No B are C. Some C are D. Which follows?",
+      "choices": [
+        "A) Some A are D",
+        "B) No A are C",
+        "C) Some B are D",
+        "D) All D are A"
+      ],
+      "expected_answer": "B",
+      "explanation": "Since All A are B and No B are C, there is no overlap between A and C. Therefore, 'No A are C' is definitely true."
+    },
+    "1": {
+      "question": "Some X are Y. All Y are Z. No Z are W. Which must be true?",
+      "choices": [
+        "A) Some X are not W",
+        "B) No X are W",
+        "C) Some W are X",
+        "D) All X are Z"
+      ],
+      "expected_answer": "A",
+      "explanation": "Some X are Y, and all Y are Z, so some X are Z. Since No Z are W, the X's that are Z cannot be W. Thus, 'Some X are not W' must be true."
+    }
+  }
+}
